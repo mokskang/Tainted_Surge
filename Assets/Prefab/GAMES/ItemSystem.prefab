@@ -1,0 +1,178 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8852380287587554198
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1315249526330943336}
+  - component: {fileID: 5786999761925215857}
+  m_Layer: 0
+  m_Name: ItemSystem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1315249526330943336
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8852380287587554198}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5786999761925215857
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8852380287587554198}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00328498b9c54f26a77aea2c3c947af0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  eliteDropChance: 0.2
+  pickupPrefab: {fileID: 0}
+  chestPrefab: {fileID: 7931268619672651467, guid: 1c191d91c51172b4db2a240464af56b4, type: 3}
+  pickupGlowVfx: {fileID: 137301444518487914, guid: e896d0f680cf4d418e84af81a5c73b9e, type: 3}
+  pickupRadius: 1.8
+  pictures:
+  - item: Vacuum Cleaner
+    picture: {fileID: 2800000, guid: 70abd9dd9006df34b9ca5dab64009192, type: 3}
+  - item: Fuel Bottle
+    picture: {fileID: 2800000, guid: 77257283abe90b4449c5d9150538e94e, type: 3}
+  - item: Face Mask
+    picture: {fileID: 2800000, guid: 9eb04e2038e94494f977a37bbd403489, type: 3}
+  - item: Antibiotics
+    picture: {fileID: 2800000, guid: 0b88c9994acf25c4496ad60df20f69b0, type: 3}
+  - item: Adrenaline
+    picture: {fileID: 2800000, guid: c4759269b9de764418d27fceb3a1fbe1, type: 3}
+  - item: Energy Drink
+    picture: {fileID: 2800000, guid: dadadcd3ac84cb44abcfcdbff3935059, type: 3}
+  - item: Sample Tube
+    picture: {fileID: 2800000, guid: 8f1064423e77eb5458669d8c60f17ec1, type: 3}
+  - item: Glue Trap
+    picture: {fileID: 2800000, guid: e4d94301b1e6e0e4ab9a588476155832, type: 3}
+  - item: Eco Poster
+    picture: {fileID: 2800000, guid: 242bd3e93b115234ca6c9151b937083a, type: 3}
+  - item: Deodorant
+    picture: {fileID: 2800000, guid: 20ec3d71e95f4c61adb76ced51499186, type: 3}
+  - item: Mercury
+    picture: {fileID: 2800000, guid: 9f2a68564b67437ea8dd89d5b5f8e78d, type: 3}
+  - item: Thermometer
+    picture: {fileID: 2800000, guid: 46c3c09012b648f5b9dc1662f3600fa9, type: 3}
+  - item: Used Battery
+    picture: {fileID: 2800000, guid: 16fb52f82542451da59ad67f18ef5fcd, type: 3}
+  - item: Spray Can
+    picture: {fileID: 2800000, guid: 8973a2eee87347a690e523cef47a37b0, type: 3}
+  - item: Withered Flower
+    picture: {fileID: 2800000, guid: 8db4570ad9264111ada33890cf251ae3, type: 3}
+  - item: Cactus
+    picture: {fileID: 2800000, guid: 195847f31c5e483fad8d01e3f83737cd, type: 3}
+  - item: Banana Peel
+    picture: {fileID: 2800000, guid: f40b4c4603974c9580e20e687af9d551, type: 3}
+  - item: Tissue
+    picture: {fileID: 2800000, guid: 889241715bde47818266a62112d4d6ff, type: 3}
+  - item: Disinfectant
+    picture: {fileID: 2800000, guid: 50cf546c6c06458db8d67e03d69f8eab, type: 3}
+  - item: Trash Bag
+    picture: {fileID: 2800000, guid: eb2553908c144796872308db23904f58, type: 3}
+  - item: Rusty Nail
+    picture: {fileID: 2800000, guid: 819aa2e9e46e4a9cbf205d9ac6efa9e6, type: 3}
+  - item: Megaphone
+    picture: {fileID: 2800000, guid: b35786535b7a41acafa21f00c4a37645, type: 3}
+  - item: Petri Dish
+    picture: {fileID: 2800000, guid: 465d93ef7ffc4b359282fd265d93d9b7, type: 3}
+  - item: Old Sneakers
+    picture: {fileID: 2800000, guid: 0a64ffbeb71f4136b50301e4d8d2d1e6, type: 3}
+  - item: Expired Perfume
+    picture: {fileID: 2800000, guid: e08baac23e43409198632a1884545255, type: 3}
+  - item: Wine Glass
+    picture: {fileID: 2800000, guid: ea88eac23bc44d4082137249a39b5f60, type: 3}
+  - item: Spring
+    picture: {fileID: 2800000, guid: 49da1f3833ea46f595e9a04a0d085bc5, type: 3}
+  - item: Small Hammer
+    picture: {fileID: 2800000, guid: 179093b46fb349c9b2413537c502d2bc, type: 3}
+  - item: Sledgehammer
+    picture: {fileID: 2800000, guid: d9495b4db68443b9a3501017d955f756, type: 3}
+  - item: Power Bank
+    picture: {fileID: 2800000, guid: 8f194803a96f404184a19569b3a23da7, type: 3}
+  - item: Mok's Rotten Egg
+    picture: {fileID: 2800000, guid: e2f772b2e106481180b1e0af7f93eb6b, type: 3}
+  - item: Cushion
+    picture: {fileID: 2800000, guid: c0fdf77b39bb4d00a6f397f3cdee569f, type: 3}
+  - item: Wallet
+    picture: {fileID: 2800000, guid: a11d874d56754712a41c5f458a602724, type: 3}
+  - item: Cockroach
+    picture: {fileID: 2800000, guid: e6850df1ef3b451db78f41aef3972f11, type: 3}
+  - item: Mosquito
+    picture: {fileID: 2800000, guid: 4c9c7a2022ca4788bfea6c1f4d65e700, type: 3}
+  - item: Stray Hair
+    picture: {fileID: 2800000, guid: cb2948a0207145b781637962c89905a5, type: 3}
+  - item: Wig
+    picture: {fileID: 2800000, guid: 78ed1e58ffa444608eaecf0704a2bbf8, type: 3}
+  - item: Bubble Gum
+    picture: {fileID: 2800000, guid: cd0d100304e24559871a09f675b37eaa, type: 3}
+  - item: Cleaning Brush
+    picture: {fileID: 2800000, guid: fc64472366af43b4b467d4f060336bd5, type: 3}
+  - item: Soap
+    picture: {fileID: 2800000, guid: a935334ea1f94895a84b4c24582423d2, type: 3}
+  - item: Potted Plant
+    picture: {fileID: 2800000, guid: b15c2b51cefb44bea0fdc2a65e476689, type: 3}
+  - item: Eco Bag
+    picture: {fileID: 2800000, guid: 125c1e832abb461691b1263a7867bb52, type: 3}
+  - item: Plastic Bag
+    picture: {fileID: 2800000, guid: f1bc0d09d8e84899b83d012e0dfa25ac, type: 3}
+  - item: Basket
+    picture: {fileID: 2800000, guid: 75aaa575f8b242dab07ef36fac9fc3b2, type: 3}
+  - item: Mushroom
+    picture: {fileID: 2800000, guid: 79b170e756c6406d865c874714d53faf, type: 3}
+  - item: Dirty Handkerchief
+    picture: {fileID: 2800000, guid: 062dacf929f448df9e65612cb5878348, type: 3}
+  - item: Clean Handkerchief
+    picture: {fileID: 2800000, guid: 564473ea39364bfa9bcfe4d57a302e91, type: 3}
+  - item: Schrodinger's Handkerchief
+    picture: {fileID: 2800000, guid: 7730e50186f74b5691370f94bb89f1d3, type: 3}
+  - item: Haystack
+    picture: {fileID: 2800000, guid: d63cf1481dfd40618a51e73f85125f9d, type: 3}
+  - item: Seed Packet
+    picture: {fileID: 2800000, guid: de6a1fe8cd5748a0bc6262bbf7649ff4, type: 3}
+  - item: Boulder
+    picture: {fileID: 2800000, guid: 087d7ac9390641048d96847c25de422d, type: 3}
+  - item: Earthworm
+    picture: {fileID: 2800000, guid: d31126787cca4f6f83b64af931492686, type: 3}
+  - item: Sandpaper
+    picture: {fileID: 2800000, guid: 8dc4756f1d3c492a88caed558bc31ad9, type: 3}
+  - item: Jonathan's Pocket
+    picture: {fileID: 2800000, guid: 46822726a39941bc93f409491eb8468b, type: 3}
+  - item: Useless Scrap
+    picture: {fileID: 2800000, guid: 05b3bd9840624feba612d19ee01cfc70, type: 3}
+  - item: Yuu's Fist
+    picture: {fileID: 2800000, guid: d96ce9b7874b4f0fb776752bd561448c, type: 3}
+  - item: Jeff's Ember Soul
+    picture: {fileID: 2800000, guid: 3294fbbde06d45868d9c57b5acfde72e, type: 3}
+  - item: Clay
+    picture: {fileID: 2800000, guid: 9adca038cb054620ab9e8498ea1fdaca, type: 3}
+  - item: Cement Brick
+    picture: {fileID: 2800000, guid: 3fed2ab89f4546e1b0a5386f05e980cd, type: 3}
+  - item: Clockwork
+    picture: {fileID: 2800000, guid: d9573c6bc6e64d2588dfa05ab242e24f, type: 3}
+  - item: Playing Cards
+    picture: {fileID: 2800000, guid: 1b9ffd0fa17944259973972666844296, type: 3}
+  pickupPictureSize: 1.7
+  fireVfxPrefab: {fileID: 8852380287587554198, guid: 81a49288c24c456fbf00398e85271e52, type: 3}
+  bottlePrefab: {fileID: 7258388522492300863, guid: 14fc70e71f1f04240a9d8f325e7ae18e, type: 3}
+  bottleScale: 0.5

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b00e7a1c0de4a5e9b0a7e11a9a6b010, type: 3}
+  m_Name: UiSprites
+  m_EditorClassIdentifier: 
+  panel: {fileID: 21300000, guid: 5b00e7a1c0de4a5e9b0a7e11a9a6b001, type: 3}
+  outline: {fileID: 21300000, guid: 5b00e7a1c0de4a5e9b0a7e11a9a6b002, type: 3}
+  disc: {fileID: 21300000, guid: 5b00e7a1c0de4a5e9b0a7e11a9a6b003, type: 3}
+  glow: {fileID: 21300000, guid: 5b00e7a1c0de4a5e9b0a7e11a9a6b004, type: 3}
+  diamond: {fileID: 21300000, guid: 5b00e7a1c0de4a5e9b0a7e11a9a6b005, type: 3}
+  vignette: {fileID: 21300000, guid: 5b00e7a1c0de4a5e9b0a7e11a9a6b006, type: 3}
+  arrow: {fileID: 21300000, guid: 5b00e7a1c0de4a5e9b0a7e11a9a6b007, type: 3}
+  objectiveArrow: {fileID: 21300000, guid: 5b00e7a1c0de4a5e9b0a7e11a9a6b008, type: 3}
+  guideGlow: {fileID: 21300000, guid: 5b00e7a1c0de4a5e9b0a7e11a9a6b009, type: 3}
+  pollutionGems:
+  - {fileID: 21300000, guid: 0211bd804e62e594ba898408fd429356, type: 3}
+  - {fileID: 21300000, guid: e6556ae021d150a40a680bef168d2310, type: 3}
+  - {fileID: 21300000, guid: 8e39653f911f4ab44b492e607e4d52ca, type: 3}
+  - {fileID: 21300000, guid: 7b02a23f007d1014d9ea1d919251ef2e, type: 3}

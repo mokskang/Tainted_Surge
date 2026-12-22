@@ -1,0 +1,227 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5190000000000000001
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5190000000000000002}
+  - component: {fileID: 5190000000000000003}
+  m_Layer: 0
+  m_Name: TalentProps
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5190000000000000002
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5190000000000000001}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5190000000000000003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5190000000000000001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8430d9b352164e268d8c90a4683b5464, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  props:
+  - talent: Cowboy
+    character: -1
+    attach: 
+    placedAs: CowboyHat
+    model: {fileID: 919132149155446097, guid: d89238b6d3f8bd9409fec20a68083452, type: 3}
+    position: {x: 0.0295, y: -0.625, z: -3.36}
+    rotation: {x: -0.70711, y: 0, z: 0, w: 0.70711}
+    scale: {x: 10, y: 10, z: 10}
+    follows: 1
+    floats: 0
+    hopHeight: 0.85
+    hopSpeed: 1.3
+  - talent: Juggernaut
+    character: -1
+    attach: 
+    placedAs: WoodenShield
+    model: {fileID: 919132149155446097, guid: 60fced1a90418a544afb79280d1966e2, type: 3}
+    position: {x: -0.23, y: -0.445, z: -4.08}
+    rotation: {x: -0.70711, y: 0, z: 0, w: 0.70711}
+    scale: {x: 10, y: 10, z: 10}
+    follows: 1
+    floats: 0
+    hopHeight: 0.45
+    hopSpeed: 1
+  - talent: Windrunner
+    character: -1
+    attach: 
+    placedAs: Windmill
+    model: {fileID: 919132149155446097, guid: dd628befd90d4bb4fb14dcd77cd1257d, type: 3}
+    position: {x: -0.42, y: -0.25, z: -1.355}
+    rotation: {x: -0.70711, y: 0, z: 0, w: 0.70711}
+    scale: {x: 12.5, y: 12.5, z: 12.5}
+    follows: 1
+    floats: 0
+    hopHeight: 0.45
+    hopSpeed: 1
+  - talent: Purifier
+    character: -1
+    attach: 
+    placedAs: PottedPlant
+    model: {fileID: 919132149155446097, guid: e57c041b887656849b19b1e1f427c9a3, type: 3}
+    position: {x: -0.081, y: -0.2935, z: -2.38}
+    rotation: {x: -0.70711, y: 0, z: 0, w: 0.70711}
+    scale: {x: 10, y: 10, z: 10}
+    follows: 1
+    floats: 0
+    hopHeight: 0.45
+    hopSpeed: 1
+  - talent: Overclocker
+    character: -1
+    attach: 
+    placedAs: AntennaRod
+    model: {fileID: 919132149155446097, guid: 49af7668dea858849be3e9c5d3fbcc69, type: 3}
+    position: {x: -0.625, y: 0.635, z: 0.15}
+    rotation: {x: -0.68591, y: -0.17185, z: 0.17185, w: 0.68591}
+    scale: {x: 30, y: 30, z: 10}
+    follows: 0
+    floats: 0
+    hopHeight: 0.45
+    hopSpeed: 1
+  - talent: Scavenger
+    character: -1
+    attach: 
+    placedAs: ClothSack
+    model: {fileID: 919132149155446097, guid: a505bf634b3481e439bddb5df1ca65c4, type: 3}
+    position: {x: 0.056, y: -0.076, z: -1.03}
+    rotation: {x: 0.13851, y: 0.82069, z: 0.16004, w: -0.53073}
+    scale: {x: 7.5, y: 7.5, z: 7.5}
+    follows: 0
+    floats: 0
+    hopHeight: 0.45
+    hopSpeed: 1
+  - talent: Scholar
+    character: -1
+    attach: 
+    placedAs: Book
+    model: {fileID: 919132149155446097, guid: d1208bcfdfe55dd4996166f5558125b3, type: 3}
+    position: {x: -0.013, y: -0.08, z: -1.805}
+    rotation: {x: -0.83927, y: 0, z: 0, w: 0.54371}
+    scale: {x: 9, y: 7.5, z: 7.5}
+    follows: 1
+    floats: 1
+    hopHeight: 0.45
+    hopSpeed: 1
+  - talent: Brawler
+    character: -1
+    attach: 
+    placedAs: BoxingGlove
+    model: {fileID: 919132149155446097, guid: 540ffb286631ea948b9b31a131628293, type: 3}
+    position: {x: -0.83, y: -0.245, z: -3.68}
+    rotation: {x: -0.70711, y: 0, z: 0, w: 0.70711}
+    scale: {x: 10, y: 10, z: 10}
+    follows: 1
+    floats: 0
+    hopHeight: 0.45
+    hopSpeed: 1
+  - talent: Medic
+    character: -1
+    attach: 
+    placedAs: Syringe
+    model: {fileID: 919132149155446097, guid: 46e263f2d227e5d49bfcd19970edd9d5, type: 3}
+    position: {x: 0.6375, y: 0.462, z: -0.365}
+    rotation: {x: -0.76691, y: -0.23217, z: 0.401, w: 0.44402}
+    scale: {x: 10, y: 10, z: 10}
+    follows: 0
+    floats: 0
+    hopHeight: 0.45
+    hopSpeed: 1
+  - talent: Giant Slayer
+    character: -1
+    attach: 
+    placedAs: SlingShot
+    model: {fileID: 919132149155446097, guid: 916932c63d0a54a4189c2584abeedabc, type: 3}
+    position: {x: -1.0815, y: -0.365, z: -2.74}
+    rotation: {x: -0.70711, y: 0, z: 0, w: 0.70711}
+    scale: {x: 10, y: 10, z: 10}
+    follows: 1
+    floats: 0
+    hopHeight: 0.45
+    hopSpeed: 1
+  - talent: Wide Reach
+    character: -1
+    attach: 
+    placedAs: MagnifyingGlass
+    model: {fileID: 919132149155446097, guid: 670b8965b65b32542941354f6fa052a9, type: 3}
+    position: {x: -0.46, y: -0.115, z: 1.075}
+    rotation: {x: 0, y: 0.04158, z: 0, w: 0.99913}
+    scale: {x: 12.5, y: 12.5, z: 12.5}
+    follows: 0
+    floats: 0
+    hopHeight: 0.45
+    hopSpeed: 1
+  - talent: Trapper
+    character: -1
+    attach: 
+    placedAs: TrapForMomo
+    model: {fileID: 919132149155446097, guid: 0797a29999ad23c4b8d4eb671b176036, type: 3}
+    position: {x: -0.729, y: -0.225, z: -1.75}
+    rotation: {x: -0.70232, y: 0, z: 0, w: 0.71186}
+    scale: {x: 10, y: 10, z: 10}
+    follows: 1
+    floats: 0
+    hopHeight: 0.45
+    hopSpeed: 1
+  - talent: Glass Cannon
+    character: -1
+    attach: 
+    placedAs: GlassBottle
+    model: {fileID: 919132149155446097, guid: bf74aaa7c05f1254fa63b21a31a73cd7, type: 3}
+    position: {x: 0.2605, y: -0.465, z: -2.61}
+    rotation: {x: -0.70711, y: 0, z: 0, w: 0.70711}
+    scale: {x: 4, y: 4, z: 4}
+    follows: 1
+    floats: 0
+    hopHeight: 0.45
+    hopSpeed: 1
+  - talent: Lucky
+    character: -1
+    attach: 
+    placedAs: FourLeaf
+    model: {fileID: 919132149155446097, guid: da7f2570ea3822f4b87a154fe5990ac4, type: 3}
+    position: {x: 0.513, y: -0.36, z: -2.06}
+    rotation: {x: 0, y: 0.70711, z: 0.70711, w: 0}
+    scale: {x: 10, y: 10, z: 10}
+    follows: 1
+    floats: 0
+    hopHeight: 0.45
+    hopSpeed: 1
+  - talent: Iron Will
+    character: -1
+    attach: 
+    placedAs: AnvilForMomo
+    model: {fileID: 919132149155446097, guid: 5b2112f01624d4248b2b90f3a962eff1, type: 3}
+    position: {x: 0.0335, y: -0.465, z: -4.695}
+    rotation: {x: -0.70711, y: 0, z: 0, w: 0.70711}
+    scale: {x: 15, y: 15, z: 15}
+    follows: 1
+    floats: 0
+    hopHeight: 0.22
+    hopSpeed: 0.65
